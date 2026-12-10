@@ -46,20 +46,3 @@ curl -X POST http://localhost:8001/shorten -H "Content-Type: application/json" -
 curl -i http://localhost:8001/SHORT_ID
 curl http://localhost:8001/stats/SHORT_ID
 ```
-
-## GitHub и Docker Hub
-Создайте публичный GitHub-репозиторий, затем:
-```bash
-git init
-git add .
-git commit -m "Add FastAPI ToDo and Short URL microservices"
-git branch -M main
-git remote add origin https://github.com/YOUR_GITHUB_LOGIN/my-fastapi-project.git
-git push -u origin main
-```
-Публикация образов:
-```bash
-docker login
-docker push YOUR_DOCKERHUB_LOGIN/todo-service:latest
-docker push YOUR_DOCKERHUB_LOGIN/shorturl-service:latest
-```
